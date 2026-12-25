@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "photo-archive"
+version = "0.1.0"
+description = "OCR and rename paired photo archive images"
+requires-python = ">=3.10"
+dependencies = [
+    "Pillow>=10.0",
+    "pytesseract>=0.3.10",
+    "cmudict>=1.0.32",
+]
+
+[project.scripts]
+photo-archive = "photo_archive.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["photo_archive*"]
